@@ -77,7 +77,11 @@ unusual perspective meet.
 | [PsychMLGraph](https://github.com/joyboseroy/PsychMLGraph) | Knowledge graph of psychiatry ML literature, 176 papers extracted via Semantic Scholar + Groq LLM extraction · disorder/model/feature-type/dataset nodes · literature-level test of a psychiatry PhD thesis's "clinical data over imaging" argument, showing imaging's share of papers dropping from ~30% (2019) to ~10% (2024-2026) · [🤗 HuggingFace](https://huggingface.co/datasets/joyboseroy/PsychMLGraph) |
 | [conceptgraph-schmidhuber](https://github.com/joyboseroy/conceptgraph-schmidhuber) | Citation-graph verification of Schmidhuber's priority-dispute claims · LLM-tagged concept graph (92 typed edges) + independent reference-list verification across 9 checkable disputes · [Medium writeup](https://joyboseroy.medium.com/testing-schmidhubers-priority-disputes-what-a-citation-graph-pipeline-actually-finds-afc1e66eb069) |
 | [competitive_automation_overshoot](https://github.com/joyboseroy/competitive_automation_overshoot) | Formal model testing whether competitive AI-driven automation collectively overshoots each tradition's own optimal labor intensity · demand-externality (Falk & Tsoukalas) and Marxian capital-composition channels |
-| [indus_decipher](https://github.com/joyboseroy/indus_decipher) | Statistical toolkit for the undeciphered Indus Valley script · Zipf/entropy/n-gram replication of Rao-Yadav-Mahadevan methodology on 2 real corpora (2,543 + 179 inscriptions) · synthetic-civilization falsification harness |
+| [indus_decipher](https://github.com/joyboseroy/indus_decipher) | Statistical toolkit for the undeciphered Indus Valley script · Zipf/entropy/n-gram replication of Rao-Yadav-Mahadevan methodology on 2 real corpora (2,543 + 179 inscriptions) · synthetic-civilization falsification harness · [🤗 HuggingFace](https://huggingface.co/datasets/joyboseroy/indus-sequences-nulls) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7436801) |
+| [memory-under-constraints](https://github.com/joyboseroy/memory-under-constraints) | Small, strict test bench comparing memory mechanisms when memory, compute and learning experience are limited and the world keeps changing · which mechanism predicts best, and at what cost |
+| [thought-machines](https://github.com/joyboseroy/thought-machines) | Executable atlas of mathematical theories of mind, from Aristotle's syllogisms to spiking neurons · plain Python, no dependencies · 99 tests · full demo in about 15 seconds |
+| [darshana-graphmind](https://github.com/joyboseroy/darshana-graphmind) | Auditable multi-agent debate over Darshana Graph claim records · two-tier citation audit · judge calibration · LangGraph |
+| [arc-agi2-symbolic-synthesis](https://github.com/joyboseroy/arc-agi2-symbolic-synthesis) | Symbolic program synthesis for ARC-AGI-2 · DSL coverage · search guidance · hypothesis construction |
 
 ---
 
@@ -105,6 +109,7 @@ unusual perspective meet.
 - [🤗 joyboseroy/rti-bench](https://huggingface.co/datasets/joyboseroy/rti-bench) — 1,516 Indian RTI Commission decisions · outcome labels · exemption citations
 - [🤗 joyboseroy/imljd](https://huggingface.co/datasets/joyboseroy/imljd) — 3,613 Indian matrimonial litigation judgments · SC 2000–2024 · Karnataka HC
 - [🤗 joyboseroy/CognitiveDistortion-Eval](https://huggingface.co/datasets/joyboseroy/CognitiveDistortion-Eval) — 130-row LLM evaluation dataset · Beck cognitive distortions · 6 distortion types · AI/ML, clinical, telecom, and real-world r/conspiracy contexts · alignment and misinformation research
+- [🤗 joyboseroy/indus-sequences-nulls](https://huggingface.co/datasets/joyboseroy/indus-sequences-nulls) — Indus script sign sequences from two public corpora with eight matched null corpora · fixed train/test split · bootstrap example statistics
 
 ### Open Hardware
 - [apd-prostration-device](https://github.com/joyboseroy/apd-prostration-device) · [OSF](https://doi.org/10.17605/OSF.IO/MQYP6) · [Zenodo](https://doi.org/10.5281/zenodo.20351494)
