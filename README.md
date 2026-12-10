@@ -27,7 +27,6 @@ unusual perspective meet.
 | [meditation_recommender_app](https://github.com/joyboseroy/meditation_recommender_app) | LLM-guided mood → recommendation |
 | [bias_navigation](https://github.com/joyboseroy/bias_navigation) | Bias detection in news articles |
 | [banglascriptbot](https://github.com/joyboseroy/banglascriptbot) | Low-resource Indic NLP |
-| [HTM + Drift Detection](https://github.com/joyboseroy/htm_drift_detection) | Real-time anomaly detection · arXiv 2025 |
 | [pendulum-spiking-model](https://github.com/joyboseroy/pendulum-spiking-model) | Pendulum neuron model with STDP · arXiv 2025 |
 | [stsmpaper](https://github.com/joyboseroy/stsmpaper) | Spiking neurons ↔ Transformers: same algorithm, two eras · arXiv 2026 |
 | [marxbot](https://github.com/joyboseroy/marxbot) | Local RAG chatbot on domain-specific texts · TinyLlama + ChromaDB |
@@ -82,6 +81,7 @@ unusual perspective meet.
 | [thought-machines](https://github.com/joyboseroy/thought-machines) | Executable atlas of mathematical theories of mind, from Aristotle's syllogisms to spiking neurons · plain Python, no dependencies · 99 tests · full demo in about 15 seconds |
 | [darshana-graphmind](https://github.com/joyboseroy/darshana-graphmind) | Auditable multi-agent debate over Darshana Graph claim records · two-tier citation audit · judge calibration · LangGraph |
 | [arc-agi2-symbolic-synthesis](https://github.com/joyboseroy/arc-agi2-symbolic-synthesis) | Symbolic program synthesis for ARC-AGI-2 · DSL coverage · search guidance · hypothesis construction |
+| [organica](https://github.com/joyboseroy/organica) | Artificial creatures that grow up, inspired by Steve Grand's Creatures · childhood, caregiver, evolution and twin experiments · maturation and teaching helped only together, on one toy task · LLM-creature harness · NumPy |
 
 ---
 
