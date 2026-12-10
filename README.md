@@ -82,6 +82,7 @@ unusual perspective meet.
 | [darshana-graphmind](https://github.com/joyboseroy/darshana-graphmind) | Auditable multi-agent debate over Darshana Graph claim records · two-tier citation audit · judge calibration · LangGraph |
 | [arc-agi2-symbolic-synthesis](https://github.com/joyboseroy/arc-agi2-symbolic-synthesis) | Symbolic program synthesis for ARC-AGI-2 · DSL coverage · search guidance · hypothesis construction |
 | [organica](https://github.com/joyboseroy/organica) | Artificial creatures that grow up, inspired by Steve Grand's Creatures · childhood, caregiver, evolution and twin experiments · maturation and teaching helped only together, on one toy task · LLM-creature harness · NumPy |
+| [snn-ann-energy](https://github.com/joyboseroy/snn-ann-energy) | When does spiking computation save energy? · comparison ladder from MLPs to Transformers · conventional side given its own savings (8-bit, zero-skipping, pruning, change-only updates) · break-even condition w × ρ < 1 · energy modelled from operation counts |
 
 ---
 
