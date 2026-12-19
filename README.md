@@ -6,29 +6,35 @@ PhD in spiking neural networks (U. Manchester) · LLM (Golden Gate University) �
 
 15+ years in ML · [9 granted patents, 20+ filed](https://patents.justia.com/inventor/joy-bose)
 
-Research interests span neuromorphic computing, graph-constrained reasoning, contemplative technology and Green AI. I build systems where rigour and unusual perspective meet.
+I build systems where rigour and unusual perspective meet. My research keeps returning to four questions:
+
+---
+
+## 🔭 Research programmes
+
+1. **Neural computation:** how order, time, memory and energy shape intelligence. A thread running from my 2007 PhD on spiking sequence learning to current work on rank-order memory and spiking Transformers.
+2. **Verified reasoning:** how knowledge graphs, formal logic and language models can give auditable answers, in Indian law (six repos, three arXiv papers, open datasets) and in Indian logic.
+3. **Computational philosophy:** Indian and Buddhist philosophical systems represented as text-grounded graphs, then compared and tested computationally.
+4. **AI, labour and society:** what happens economically and socially when computation substitutes for human work.
+
+Everything below is an implementation, dataset or experiment connected to one of these, or applied work from my industry career.
 
 ---
 
 ## 🚀 Core expertise
-- **RAG and LLM systems:** NLP-to-SQL, document Q&A, retrieval pipelines
-- **Agentic AI:** MCP-based agents, knowledge graph and LLM orchestration
+- **RAG, LLM and agentic systems:** NLP-to-SQL, document Q&A, retrieval pipelines, MCP-based agents, knowledge graph and LLM orchestration
 - **Telecom AI:** anomaly detection, ticket resolution, financial categorisation
-- **Edge and efficient ML:** LoRA fine-tuning, TinyLlama
+- **Edge and efficient ML:** LoRA fine-tuning, TinyLlama, energy-aware task routing
 - **Neuromorphic and spiking networks:** a 20-year thread from my PhD to today
-- **Legal AI for the Indian judiciary:** six repos, three arXiv papers, open datasets
 - **Contemplative and alignment-aware tech:** sati-loop and open hardware (CERN OHL-S, archived on OSF and Zenodo)
-- **Clinical and cognitive neuroscience AI:** neurobiological knowledge graphs and a cognitive distortion eval dataset
 
 ---
 
 ## ⭐ Selected work
-- [falkor-irac](https://github.com/joyboseroy/falkor-irac): verified legal reasoning over an IRAC knowledge graph
-- [Rank-order Sparse Distributed Memory](https://arxiv.org/abs/2607.02967): paper, with [related code](https://github.com/joyboseroy/sequence-machine-revisited)
-- [stsmpaper](https://github.com/joyboseroy/stsmpaper): spiking sequence machines and Transformers
-- [darshana-graph](https://github.com/joyboseroy/darshana-graph): Indian philosophy as a text-grounded graph
-- [pramana-arena](https://github.com/joyboseroy/pramana-arena): Indian logic as executable code
-- [sati-loop](https://github.com/joyboseroy/sati-loop): closed-loop contemplative technology
+- **Neural computation:** [stsmpaper](https://github.com/joyboseroy/stsmpaper), spiking sequence machines and Transformers · [Rank-order Sparse Distributed Memory](https://arxiv.org/abs/2607.02967) paper, with [related code](https://github.com/joyboseroy/sequence-machine-revisited)
+- **Verified reasoning:** [falkor-irac](https://github.com/joyboseroy/falkor-irac), verified legal reasoning over an IRAC knowledge graph · [pramana-arena](https://github.com/joyboseroy/pramana-arena), Indian logic as executable code
+- **Computational philosophy:** [darshana-graph](https://github.com/joyboseroy/darshana-graph), Indian philosophy as a text-grounded graph
+- **Contemplative technology:** [sati-loop](https://github.com/joyboseroy/sati-loop), closed-loop contemplative technology
 
 ---
 
